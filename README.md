@@ -131,18 +131,19 @@ Built a professional dashboard including:
 Customer-Behavior-Data-Analyst-Project/
 │
 ├── Dataset/
-│
+│   └──customer_shopping_behavior.csv
+|
 ├── Images/
 │   └── dashboard.png
 │
 ├── Notebooks/
-│   └── Customer_Shopping_Behavior_Analysis.ipynb
+│   └──customer_behavior.ipynb
 │
 ├── SQL/
 │   └── customer_behavior_sql_queries.sql
 │
 ├── PowerBI/
-│   └── customer_behavior_dashboard.pbix
+│   └── customer_behavior.pbix
 │
 └── README.md
 ```
@@ -154,7 +155,7 @@ Customer-Behavior-Data-Analyst-Project/
 ## 1️⃣ Clone Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_LINK
+git clone https://github.com/vaishnavichorat/customer_behavior_analysis.git
 ```
 
 ---
@@ -164,7 +165,7 @@ git clone YOUR_GITHUB_REPOSITORY_LINK
 Run:
 
 ```text
-Customer_Shopping_Behavior_Analysis.ipynb
+customer_behavior.ipynb
 ```
 
 This notebook includes:
@@ -190,7 +191,7 @@ This notebook includes:
 Open:
 
 ```text
-customer_behavior_dashboard.pbix
+customer_behavior.pbix
 ```
 
 Explore interactive visualizations and business insights.
